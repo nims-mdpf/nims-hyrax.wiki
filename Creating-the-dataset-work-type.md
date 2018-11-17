@@ -6,5 +6,5 @@ bin/rails hyrax:default_admin_set:create
 ## Generate work type
 Reference: https://github.com/samvera/hyrax/#generate-a-work-type
 ```
-rails generate hyrax:work Work
+rails generate hyrax:work Dataset
 ```
