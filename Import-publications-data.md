@@ -29,17 +29,24 @@
 
     require 'importers/publication_importer'
     data_dir = '/data/data/pubman/'
+
+    # To import the first of the metadata files
+    metadata_file = xml_files[0]
     log_file = '/data/data/pubman_import_log_nnin.csv'
 
     # Run the import in debug mode
     # Produces a log file with the attributes and files
+    # Create a collection in Hyrax, if not available
+    # The publications are not imported into Hyrax
     debug = true
-    p1 = Importers::PublicationImporter.new(d, xml_files[0], debug, log_file)
+    p1 = Importers::PublicationImporter.new(data_dir, metadata_file, debug, log_file)
     p1.perform_create
 
     # Run the import
     # Produces a log file with the attributes and files
+    # Create a collection in Hyrax, if not available
+    # Import the publications into Hyrax
     debug = false
-    p1 = Importers::PublicationImporter.new(d, xml_files[0], debug, log_file)
+    p1 = Importers::PublicationImporter.new(data_dir, metadata_file, debug, log_file)
     p1.perform_create
     ```
