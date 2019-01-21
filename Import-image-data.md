@@ -1,8 +1,8 @@
 * Clone the [nims-ngdr](https://github.com/antleaf/nims-ngdr-development-2018) repo
 * Copy the [Imeji metadata](https://github.com/antleaf/nims-ngdr-development-2018/tree/master/Metadata/imeji) to /srv/ngdr/data/imeji
 * make sure you can access the imeji files. For example: <br/>
-  http://imeji.nims.go.jp/imeji/imeji/file/8/b0/5a/ac/b0-72da-4a56-833a-15c403f1d344/0/original/b08e0dbe1c3e8dc7bdcdc8ca88623a1f.mp4 <br/>
-  http://imeji.nims.go.jp/imeji/imeji/file/16/37/22/2d/d0-423e-440b-82d0-8b129d11e9aa/0/original/c15ad3e864209971d7060b1c542204c2.tif
+  http://imeji.nims.go.jp/imeji/file/8/b0/5a/ac/b0-72da-4a56-833a-15c403f1d344/0/original/b08e0dbe1c3e8dc7bdcdc8ca88623a1f.mp4 <br/>
+  http://imeji.nims.go.jp/imeji/file/16/37/22/2d/d0-423e-440b-82d0-8b129d11e9aa/0/original/c15ad3e864209971d7060b1c542204c2.tif
 * /srv/ngdr/data is mounted into docker at /data/data
 * SSH into docker
     ```
