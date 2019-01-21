@@ -24,26 +24,25 @@
       '/data/data/imeji/_Mon_Nov_05_17-33-00_JST_2018.rdf'
     ]
 
-    require 'importers/publication_importer'
-    data_dir = '/data/data/pubman/'
+    require 'importers/image_import'
 
     # To import the first of the metadata files
-    log_file = '/data/data/pubman_import_log_nnin.csv'
     metadata_file = xml_files[0]
+    log_file = '/data/data/imeji_import_log_1.csv'
 
     # Run the import in debug mode
     # Produces a log file with the attributes and files
     # Create a collection in Hyrax, if not available
-    # The publications are not imported into Hyrax
+    # The images are not imported into Hyrax
     debug = true
-    p1 = Importers::PublicationImporter.new(data_dir, metadata_file, debug, log_file)
-    p1.perform_create
+    p = Importers::ImageImporter.new(metadata_file, debug, log_file)
+    p.perform_create
 
     # Run the import
     # Produces a log file with the attributes and files
     # Create a collection in Hyrax, if not available
-    # Import the publications into Hyrax
+    # Import the images into Hyrax
     debug = false
-    p1 = Importers::PublicationImporter.new(data_dir, metadata_file, debug, log_file)
+    p = Importers::ImageImporter.new(metadata_file, debug, log_file)
     p1.perform_create
     ```
