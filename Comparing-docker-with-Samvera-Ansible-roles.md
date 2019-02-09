@@ -1,8 +1,9 @@
 Samvera-ansible - https://github.com/curationexperts/ansible-samvera <br/>
 Nurax - https://github.com/curationexperts/nurax
 
-### CLAMAV
-https://github.com/curationexperts/ansible-samvera/blob/master/roles/clamav/tasks/main.yml  <br/>
+### CLAMAV (only for production)
+https://github.com/curationexperts/ansible-samvera/blob/master/roles/clamav/tasks/main.yml
+
 https://github.com/tiredofit/docker-clamav
 
 ### Fedora
@@ -13,7 +14,7 @@ Add opts for the following
  * Postgres database
  * Memory settings
 
-### ffmpeg
+### ffmpeg (not needed for now, as no need for AV support)
 * built with libraries enabled <br/>
   https://github.com/curationexperts/ansible-samvera/blob/master/roles/ffmpeg/tasks/main.yml
 
@@ -32,13 +33,17 @@ https://github.com/curationexperts/ansible-samvera/blob/master/roles/first_deplo
 ### FITS
 https://github.com/curationexperts/ansible-samvera/blob/master/roles/fits/tasks/main.yml
 
+_Note_ This install version 0.8.4 while we are installing fits 1.0.5, so ignoring.
+
 ### Imagemagick
 https://github.com/curationexperts/ansible-samvera/tree/master/roles/imagemagick/tasks
+
+Useful to install packages installed above
 
 ### Nodejs
 https://github.com/curationexperts/ansible-samvera/blob/master/roles/node/tasks/main.yml <br/>
 https://github.com/nodejs/docker-node <br/>
-If we want both rails and node, we could do a multi-stage build <br/>
+If we want both rails and node image in the dockerfile, we could do a multi-stage build <br/>
 https://docs.docker.com/develop/develop-images/multistage-build/
 
 ### RAILS
