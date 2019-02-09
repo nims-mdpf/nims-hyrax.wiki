@@ -37,7 +37,9 @@ https://github.com/curationexperts/ansible-samvera/tree/master/roles/imagemagick
 
 ### Nodejs
 https://github.com/curationexperts/ansible-samvera/blob/master/roles/node/tasks/main.yml <br/>
-https://github.com/nodejs/docker-node
+https://github.com/nodejs/docker-node <br/>
+If we want both rails and node, we could do a multi-stage build <br/>
+https://docs.docker.com/develop/develop-images/multistage-build/
 
 ### RAILS
 * Check all packages are installed <br/>
