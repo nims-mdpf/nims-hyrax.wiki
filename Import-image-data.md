@@ -44,5 +44,5 @@
     # Import the images into Hyrax
     debug = false
     p = Importers::ImageImporter.new(metadata_file, debug, log_file)
-    p1.perform_create
+    p.perform_create
     ```
