@@ -14,7 +14,7 @@ Add opts for the following
  * Postgres database
  * Memory settings
 
-### ffmpeg (not needed for now, as no need for AV support)
+### ffmpeg
 * built with libraries enabled <br/>
   https://github.com/curationexperts/ansible-samvera/blob/master/roles/ffmpeg/tasks/main.yml
 
