@@ -24,7 +24,7 @@
       '/data/data/imeji/_Mon_Nov_05_17-33-00_JST_2018.rdf'
     ]
 
-    require 'importers/image_import'
+    require 'importers/image_importer'
 
     # To import the first of the metadata files
     metadata_file = xml_files[0]
