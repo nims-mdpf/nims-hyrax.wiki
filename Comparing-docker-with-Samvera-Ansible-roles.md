@@ -6,7 +6,7 @@ https://github.com/curationexperts/ansible-samvera/blob/master/roles/clamav/task
 
 https://github.com/tiredofit/docker-clamav
 
-### Fedora
+### Fedora _(done)_
 https://github.com/curationexperts/ansible-samvera/blob/master/roles/fedora/templates/tomcat7.j2
 
 Add opts for the following
@@ -14,11 +14,11 @@ Add opts for the following
  * Postgres database
  * Memory settings
 
-### ffmpeg
+### ffmpeg _(done)_
 * built with libraries enabled <br/>
   https://github.com/curationexperts/ansible-samvera/blob/master/roles/ffmpeg/tasks/main.yml
 
-### Solr
+### Solr _(done)_
 * Check config files <br/>
   https://github.com/curationexperts/ansible-samvera/blob/master/roles/first_deploy/tasks/main.yml#L78-L113
 * Set min and max memory? <br/>
@@ -26,16 +26,16 @@ Add opts for the following
 * Set nofile and nproc limits? <br/>
   https://github.com/curationexperts/ansible-samvera/blob/master/roles/solr/files/solr_limits.conf
 
-### Database
+### Database _(done)_
 * Check config <br/>
 https://github.com/curationexperts/ansible-samvera/blob/master/roles/first_deploy/templates/database.yml.j2
 
-### FITS
+### FITS _(done)_
 https://github.com/curationexperts/ansible-samvera/blob/master/roles/fits/tasks/main.yml
 
 _Note_ This install version 0.8.4 while we are installing fits 1.0.5, so ignoring.
 
-### Imagemagick
+### Imagemagick _(done)_
 https://github.com/curationexperts/ansible-samvera/tree/master/roles/imagemagick/tasks
 
 Useful to install packages installed above
@@ -50,7 +50,7 @@ https://docs.docker.com/develop/develop-images/multistage-build/
 * Check all packages are installed <br/>
   https://github.com/curationexperts/ansible-samvera/blob/master/roles/packages/tasks/main.yml
 
-### Postgres
+### Postgres _(done)_
  * backup?  <br/>
    https://github.com/curationexperts/ansible-samvera/blob/master/roles/postgres/tasks/main.yml
 
