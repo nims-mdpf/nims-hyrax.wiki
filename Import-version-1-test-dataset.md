@@ -2,7 +2,7 @@
 * Copy the [Sample dataset](https://github.com/antleaf/nims-ngdr-development-2018/tree/master/Sample_Datasets/2018-11-19) to /srv/ngdr/data/2018-11-19 <br/>This will be available at /data/data/2018-11-19 within the docker web container
 * Start bash in the web docker container
     ```
-    $ docker exec -it nimshyrax_web_1 /bin/bash
+    $ docker-compose exec web /bin/bash
     ```
 * Start a rails console
     ```
@@ -11,16 +11,18 @@
 * Import the dataset
     ```
     import_dir = '/data/data/2018-11-19/'
-
-    ## To run in debug mode
     require 'importers/dataset_importer'
-    d = Importers::DatasetImporter.new(import_dir, 'mandatory.xml', true)
+    collections = nil
+    log_file = 'data/import_dataset_log.csv'
+  
+    ## To run in debug mode
+    # This will not import but produce the log file with the metadata attributes
+    debug = true
+    d = Importers::DatasetImporter.new(import_dir, 'mandatory.xml', collections, debug, log_file)
     d.perform_create
-    # This will pollute your dataset with error.json files. 
-    # Sorry! I'll fix the importer at some point to not do this.
 
     ## To run the importer
-    require 'importers/dataset_importer'
-    d = Importers::DatasetImporter.new(import_dir)
+    debug = false
+    d = Importers::DatasetImporter.new(import_dir, 'mandatory.xml', collections, debug, log_file)
     d.perform_create
     ```
