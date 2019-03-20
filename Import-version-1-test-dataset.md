@@ -22,6 +22,7 @@
     d.perform_create
 
     ## To run the importer
+    # This will import the datasets and produce the log file with the metadata attributes and errors, if any
     debug = false
     d = Importers::DatasetImporter.new(import_dir, 'mandatory.xml', collections, debug, log_file)
     d.perform_create
