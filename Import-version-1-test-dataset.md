@@ -9,20 +9,24 @@
     bundle exec rails c
     ```
 * Import the dataset
+  * Require the importer code and set the values for collections and log_file <br/>
+    __NOTE__ At this point set collections = nil until support for collections is improved
     ```
     import_dir = '/data/data/2018-11-19/'
     require 'importers/dataset_importer'
     collections = nil
     log_file = 'data/import_dataset_log.csv'
-  
-    ## To run in debug mode
-    # This will not import but produce the log file with the metadata attributes
+    ```
+  * To run in debug mode <br/>
+    __NOTE__ This will not import but produce the log file with the metadata attributes
+    ```
     debug = true
     d = Importers::DatasetImporter.new(import_dir, 'mandatory.xml', collections, debug, log_file)
     d.perform_create
-
-    ## To run the importer
-    # This will import the datasets and produce the log file with the metadata attributes and errors, if any
+    ```
+  * To import the datasets <br/>
+    __NOTE__ This will import the datasets and produce the log file with the metadata attributes and errors, if any
+    ```
     debug = false
     d = Importers::DatasetImporter.new(import_dir, 'mandatory.xml', collections, debug, log_file)
     d.perform_create
