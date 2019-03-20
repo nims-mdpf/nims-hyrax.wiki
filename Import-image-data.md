@@ -31,16 +31,16 @@
     metadata_file = xml_files[0]
     ```
   * To run the import in debug mode <br/>
-    # This will produce a log file with the attributes and files <br/>
-    # The images are not imported into Hyrax <br/>
+    This will produce a log file with the attributes and files. The log file can be found in /srv/ngdr/data/ and is timestamped. <br/>
+    The images are not imported into Hyrax <br/>
     ```
     debug = true
     p = Importers::ImageImporter::Importer.new(metadata_file, debug)
     p.perform_create
     ```
   * To import the images <br/>
-    # This produces a log file with the attributes, files and errors, if any <br/>
-    # The images are imported into Hyrax
+    This produces a log file with the attributes, files and errors, if any. The log file can be found in /srv/ngdr/data/ and is timestamped. <br/>
+    The images are imported into Hyrax
     ```
     debug = false
     p = Importers::ImageImporter::Importer.new(metadata_file, debug)
