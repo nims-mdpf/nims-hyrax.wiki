@@ -14,9 +14,7 @@
     bundle exec rails c
     ```
 
-## Run the importer and import a directory of datasets
-
-### The bulk importer takes the following input values
+## The bulk importer takes the following input values
 
  * _import_dir_ <br>
    The import directory containing the dataset directories to import. The path needs to be relative to the rails application or an absolute path
@@ -30,7 +28,7 @@
    Default is false. <br>
    If set to true, a dry run of the import will take place. The dataset is not imported into Hyrax, but all of the processing is done and you can see the dataset attributes parsed, the list of files to be imported and errors, if any.
 
-### To run the bulk importer in debug mode
+## To run the bulk importer in debug mode
 
 ```
 require 'importers/dataset_importer'
@@ -54,7 +52,7 @@ The log file will containe the following columns: <br>
  * errors - the list of errors from the import, if any <br/>
  * time taken - the time taken to do the import 
 
-### To bulk import the datasets
+## To bulk import the datasets
 
 ```
 require 'importers/dataset_importer'
