@@ -28,7 +28,7 @@
       '/data/data/pubman_metadata/escidoc_dump_genso.xml'
     ]
 
-    require 'importers/publication_importer/importer'
+    require 'importers/publication_importer'
     import_dir = 'data/pubman'
     # To import the first of the metadata files
     metadata_file = xml_files[0]
