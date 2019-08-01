@@ -64,3 +64,12 @@ Set `SECRET_KEY_BASE` and `DEVISE_SECRET_KEY` in `.env`
 `docker exec -it nims-hyrax_git_web_1 /bin/bash`
 To interrogate the database:
 `docker exec -it nims-hyrax_git_db_1 psql -U postgres`
+
+
+
+## Importing Content
+
+* [Importing test Data](https://github.com/antleaf/nims-hyrax/wiki/Import-dataset-data-in-batches)
+* [Importing Images](https://github.com/antleaf/nims-hyrax/wiki/Import-image-data)
+* [Importing Publications Data](https://github.com/antleaf/nims-hyrax/wiki/Import-publications-data)
+
