@@ -9,7 +9,6 @@ See also [wiki instructions](https://github.com/antleaf/nims-hyrax/wiki)
 1. Make the other local data directory `mkdir -p /mnt/ngdr/`
 1. Copy [sample datasets](https://github.com/antleaf/nims-mdr-development/tree/master/Sample_Datasets/2019-01-31) to `/srv/ngdr/data/sample_datasets`
 1. If necessary, delete the volumes:
-
 ```
 docker volume rm nims-hyrax_cache ; \
  docker volume rm nims-hyrax_db ; \
@@ -20,9 +19,7 @@ docker volume rm nims-hyrax_cache ; \
  docker volume rm nims-hyrax_redis ; \
  docker volume rm nims-hyrax_solr_home ;
 ```
-
 1. create the volumes:
-
 ```
 docker volume create nims-hyrax_cache ; \
  docker volume create nims-hyrax_db ; \
