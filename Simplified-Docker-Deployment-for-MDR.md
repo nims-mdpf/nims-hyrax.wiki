@@ -11,8 +11,14 @@ See also [wiki instructions](https://github.com/antleaf/nims-hyrax/wiki)
 1. If necessary, delete the volumes:
 
 ```
-hello
-world
+docker volume rm nims-hyrax_cache ; \
+ docker volume rm nims-hyrax_db ; \
+ docker volume rm nims-hyrax_derivatives ; \
+ docker volume rm nims-hyrax_fcrepo ; \
+ docker volume rm nims-hyrax_file_uploads ; \
+ docker volume rm nims-hyrax_letsencrypt ; \
+ docker volume rm nims-hyrax_redis ; \
+ docker volume rm nims-hyrax_solr_home ;
 ```
 
 
@@ -77,4 +83,3 @@ Set `SECRET_KEY_BASE` and `DEVISE_SECRET_KEY` in `.env`
 `docker exec -it nims-hyrax_git_web_1 /bin/bash`
 To interrogate the database:
 `docker exec -it nims-hyrax_git_db_1 psql -U postgres`
-
