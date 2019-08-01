@@ -21,21 +21,6 @@ docker volume rm nims-hyrax_cache ; \
  docker volume rm nims-hyrax_solr_home ;
 ```
 
-
-
-
- ```
-docker volume rm nims-hyrax_cache ; \
- docker volume rm nims-hyrax_db ; \
- docker volume rm nims-hyrax_derivatives ; \
- docker volume rm nims-hyrax_fcrepo ; \
- docker volume rm nims-hyrax_file_uploads ; \
- docker volume rm nims-hyrax_letsencrypt ; \
- docker volume rm nims-hyrax_redis ; \
- docker volume rm nims-hyrax_solr_home ;
-```
-
-
 9. create the volumes:
 
 ```
