@@ -69,7 +69,6 @@ To interrogate the database:
 
 ## Importing Content
 
-* [Importing test Data](https://github.com/antleaf/nims-hyrax/wiki/Import-dataset-data-in-batches)
-* [Importing Images](https://github.com/antleaf/nims-hyrax/wiki/Import-image-data)
-* [Importing Publications Data](https://github.com/antleaf/nims-hyrax/wiki/Import-publications-data)
-
+* [Instructions for importing test Data](https://github.com/antleaf/nims-hyrax/wiki/Import-dataset-data-in-batches)
+* [Instructions for importing Images](https://github.com/antleaf/nims-hyrax/wiki/Import-image-data)
+* [Instructions for importing Publications Data](https://github.com/antleaf/nims-hyrax/wiki/Import-publications-data)
