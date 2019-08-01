@@ -25,6 +25,8 @@
       '/data/data/imeji/data_export_col_PK_GJp0wrrycetcj.xml'
     ]
 
+    require 'importers/image_importer/collections'
+    require 'importers/image_importer/parse_xml'
     require 'importers/image_importer/importer'
 
     # To import the first of the metadata files
