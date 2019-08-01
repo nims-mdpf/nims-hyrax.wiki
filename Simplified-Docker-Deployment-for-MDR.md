@@ -2,13 +2,20 @@ This is adapted from the Git repo ([NIMS-hyrax](https://github.com/antleaf/nims-
 See also [wiki instructions](https://github.com/antleaf/nims-hyrax/wiki)
 
 ## Setup
-Clone the [repository](https://github.com/antleaf/nims-hyrax)
-Run `git flow init`
-Create the environment file .env. You can start by copying the template file  [.env.template](https://github.com/antleaf/nims-hyrax/blob/develop/.env.template)  to .env and customising the values to your setup.
-Make the local data directory: `mkdir -p /srv/ngdr/data/`
-Make the other local data directory `mkdir -p /mnt/ngdr/`
-Copy [sample datasets](https://github.com/antleaf/nims-mdr-development/tree/master/Sample_Datasets/2019-01-31) to `/srv/ngdr/data/sample_datasets`
-If necessary, delete the volumes:
+1. Clone the [repository](https://github.com/antleaf/nims-hyrax)
+1. Run `git flow init`
+1. Create the environment file .env. You can start by copying the template file  [.env.template](https://github.com/antleaf/nims-hyrax/blob/develop/.env.template)  to .env and customising the values to your setup.
+1. Make the local data directory: `mkdir -p /srv/ngdr/data/`
+1. Make the other local data directory `mkdir -p /mnt/ngdr/`
+1. Copy [sample datasets](https://github.com/antleaf/nims-mdr-development/tree/master/Sample_Datasets/2019-01-31) to `/srv/ngdr/data/sample_datasets`
+1. If necessary, delete the volumes:
+
+```
+hello
+world
+```
+
+
 
 
  ```
