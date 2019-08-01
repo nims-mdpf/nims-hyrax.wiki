@@ -28,6 +28,7 @@
     require 'importers/image_importer/collections'
     require 'importers/image_importer/parse_xml'
     require 'importers/image_importer/importer'
+    require 'importers/hyrax_importer'
 
     # To import the first of the metadata files
     metadata_file = xml_files[0]
