@@ -6,7 +6,7 @@
 
 * SSH into docker
     ```
-    docker exec -it nimshyrax_web_1 /bin/bash
+    docker exec -it nims-hyrax_git_web_1 /bin/bash
     ```
 
 * Start the rails console
