@@ -20,7 +20,9 @@ docker volume rm nims-hyrax_cache ; \
  docker volume rm nims-hyrax_redis ; \
  docker volume rm nims-hyrax_solr_home ;
 ```
+
 9. create the volumes:
+
 ```
 docker volume create nims-hyrax_cache ; \
  docker volume create nims-hyrax_db ; \
@@ -32,7 +34,7 @@ docker volume create nims-hyrax_cache ; \
  docker volume create nims-hyrax_solr_home ;
 ```
 
-- - - -
+***
 
 ## Environment - configuration
 Configuration should be done via the `.env` file
