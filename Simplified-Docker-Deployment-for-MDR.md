@@ -21,7 +21,7 @@ docker volume rm nims-hyrax_cache ; \
  docker volume rm nims-hyrax_solr_home ;
 ```
 
-9. create the volumes:
+1. create the volumes:
 
 ```
 docker volume create nims-hyrax_cache ; \
