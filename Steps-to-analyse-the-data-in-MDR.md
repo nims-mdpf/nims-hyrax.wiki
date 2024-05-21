@@ -1,5 +1,7 @@
 To analyse the data in MDR, we will generate a CSV file listing the properties in each dataset, with a separate CSV file for each nested property.
 
+The PR https://github.com/nims-dpfc/nims-hyrax/pull/563 has the code needed to generate these CSV files.
+
 The spreadsheets will be saved  within a directory named `data_analysis_{datetime}` in `/srv/ngdr/data/`. For example: [data_analysis_20240521T004339.tar.gz](https://github.com/antleaf/nims-mdr-development/files/15385884/data_analysis_20240521T004339.tar.gz) copied from `/srv/ngdr/data/data_analysis_20240521T004339` is the directory created from the last run of data.
 
 In the test system: the run took a few hours to produce a csv file
